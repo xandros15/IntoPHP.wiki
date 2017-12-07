@@ -18,7 +18,7 @@ chcę zobaczyć coś nowego:
 * server mysql (polecam [mariaDB](https://mariadb.org/))
 * client mysql (Jakikolwiek. Może być ten instalowany wraz z serwerem, lub [phpmyadmin](https://www.phpmyadmin.net/downloads/))
 
-Jak to wszystko zainstalować i skonfigurować opiszę w osobnym materiale.
+Jak to wszystko zainstalować i skonfigurować macie [tutaj](https://github.com/xandros15/IntoPHP/wiki/Instalacja-%C5%9Brodowiska).
 
 jestem devopsem:
 * VIM
