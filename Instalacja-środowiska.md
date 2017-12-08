@@ -1,4 +1,10 @@
+# Wersja by awaluk
+
+[https://www.phpdevs.pl/wstep-do-php/6-instalacja-php](https://www.phpdevs.pl/wstep-do-php/6-instalacja-php)
+
 # Wesja dla okienek
+
+## Instalacja
 
 Ściągamy ostatnią wersje NTS PHP z tej [strony](http://windows.php.net/download/).
 Ściągamy i instalujemy odpowiednią wersje CRT. Odnośniki do strony microsoftu powinniście znaleźć po lewej stronie [downloadu php](http://windows.php.net/download/) na zakładce **VC11, VC14 & VC15**.
@@ -8,6 +14,9 @@ Instalujemy VC zgodny z architekturą naszego procesora.
 Wypakowujemy np. do `C:\php`.
 
 Pobieramy i instalujemy [mariaDB](https://mariadb.org/download/).
+
+**Bonus**: Wraz z instalacją mariaDB można dodatkowo wybrać klienta GUI do zarządzania bazą. Od taki prosty klient.
+
 Podczas instalacji wybieramy ``Modify password for database user 'root'`` i wpisujemy hasło do zarządzania bazą. Dodatkowo ``Use UTF8 as...`` nie zaszkodzi.
 Jako serwis MySQL, Pozwalamy na połączenia na porcie 3306.
 
@@ -15,9 +24,75 @@ Aby php i mysql działał z lini wiersza poleceń musimy dodać katalogi z binar
 
 ``Win+R`` i wpisujemy ``SystemPropertiesAdvanced.exe``, klikamy ``enter``, klikamy ``zmienne środowiskowe...``, zaznaczamy zmienną ``Path``, klikamy ``Edytuj...`` i dodajemy ścieżki ``C:\php`` oraz `C:\Program Files\MariaDB 10.2\bin`
 
-Wraz z mariaDB zainstalował nam się klient z GUI HeidiSQL, którego możemy używać, do zarządzania bazą.
+
+## Konfiguracja
+
+### php
+
+W wypakowanym katalogu z php znajdujemy plik ``php.ini-development``.
+Kopiujemy go i zmieniamy jego nazwe na php.ini.
+
+Otwieramy i przechodzimy do lini zaczynającej się:
+
+```
+;;;;;;;;;;;;;;;;;;;;;;
+; Dynamic Extensions ;
+;;;;;;;;;;;;;;;;;;;;;;
+```
+
+Trochę poniżej mamy taką liste z bibliotekami
+```
+;extension=bz2
+;extension=curl
+;extension=fileinfo
+;extension=gd2
+...
+```
+
+Usuwamy znaczniki ``;`` przy bibliotekach, które nas interesują.
+
+Te bardziej używane: 
+* bz2 [archiwa bz2]
+* curl [połączenia http z zewnętrznym serwerem]
+* fileinfo [informacje o plikach, w tym mimetype]
+* gd2 [operacje na obrazkach]
+* intl [formatowanie danych na te zgodne z lokalizacją]
+* mbstring [operacje na stringach]
+* openssl [połączenia szyfrowane]
+* pdo_mysql [operacje na bazie danych typu mysql]
+
+### mysql
+
+Jak stworzyć baze i użytkownika do jej zarządzania:
+
+W konsoli wpisujemy: ``mysql -uroot -p`` po czym wpisujemy hasło, które podaliśmy podczas instalacji.
+
+Jeśli dostaniemy błąd typu:  `Can't connect to MySQL server on 'localhost'` w konsoli, jako administrator, wpisujemy `net start mysql`.
+
+Tworzymy nową baze: ``create database nazwa_bazy``
+
+Tworzymy nowego użytkownika, przypisując mu prawa do utworzonej bazy: `GRANT ALL PRIVILEGES ON nazwa_bazy.* TO 'uzytkownik'@'localhost' IDENTIFIED BY 'haslo';`
+
+Oczywiśćie nazwa_bazy, uzytkownik i haslo to wasz wybór. Polecam używać taką samą nazwe do bazy, co użytkownik, do zarządzania nią.
+
+
+## Uruchomienie
+
+Wchodzimy w terminal jako administrator.
+
+By uruchomić baze wpisujemy komende:
+
+`net start mysql` lub  `mysqld`
+
+By uruchomić serwer wpisujemy komende:
+
+`php -S localhost:80 -t \sciezka\do\mojej\strony\web` gdzie `\sciezka\do\mojej\strony`, to pełna ścieżka do folderu z waszą aplikacja.
+
+
 
 # Wersja dla pingwinków
+
+## Instalacja
 
 Wpierw musimy dodać repozytorium z najnowszym php (o ile go jeszcze nie mamy).
 
@@ -41,22 +116,19 @@ I pozostaje instalacja:
 
 ``sudo apt install php7.2-cli``
 
-# Configuracja
+## Konfiguracja
 
 @todo
 
-# Uruchomienie
+## Uruchomienie
 
-Wchodzimy w terminal jako administrator. Wpisujemy komende:
+Wpisujemy następującą komende w terminalu:
 
-`php -S localhost:80 -t \sciezka\do\mojej\strony\web` gdzie `\sciezka\do\mojej\strony`, to pełna ścieżka do folderu z waszą aplikacja.
-
-W przypadku linuxa, rozpoczynamy komende `sudo php -S...`
+`sudo php -S localhost:80 -t \sciezka\do\mojej\strony\web` gdzie `\sciezka\do\mojej\strony`, to pełna ścieżka do folderu z waszą aplikacja.
 
 Mała konkluzja:
 
 Serwer, który odpalamy z lini poleceń, jest serwerem deweloperskim. Od takie proste narzędzie do testów.
 
 ## Żródła
-[https://www.phpdevs.pl/wstep-do-php/6-instalacja-php](https://www.phpdevs.pl/wstep-do-php/6-instalacja-php)
 [https://www.colinodell.com/blog/201711/installing-php-72](https://www.colinodell.com/blog/201711/installing-php-72)
