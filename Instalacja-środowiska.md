@@ -53,6 +53,9 @@ Wchodzimy w terminal jako administrator. Wpisujemy komende:
 
 W przypadku linuxa, rozpoczynamy komende `sudo php -S...`
 
+Mała konkluzja:
+
+Serwer, który odpalamy z lini poleceń, jest serwerem deweloperskim. Od takie proste narzędzie do testów.
 
 ## Żródła
 [https://www.phpdevs.pl/wstep-do-php/6-instalacja-php](https://www.phpdevs.pl/wstep-do-php/6-instalacja-php)
