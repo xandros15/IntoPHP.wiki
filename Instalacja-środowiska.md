@@ -34,14 +34,14 @@ Kopiujemy go i zmieniamy jego nazwe na php.ini.
 
 Otwieramy i przechodzimy do lini zaczynającej się:
 
-```
+```ini
 ;;;;;;;;;;;;;;;;;;;;;;
 ; Dynamic Extensions ;
 ;;;;;;;;;;;;;;;;;;;;;;
 ```
 
 Trochę poniżej mamy taką liste z bibliotekami
-```
+```ini
 ;extension=bz2
 ;extension=curl
 ;extension=fileinfo
@@ -69,9 +69,15 @@ W konsoli wpisujemy: ``mysql -uroot -p`` po czym wpisujemy hasło, które podali
 
 Jeśli dostaniemy błąd typu:  `Can't connect to MySQL server on 'localhost'` w konsoli, jako administrator, wpisujemy `net start mysql`.
 
-Tworzymy nową baze: ``create database nazwa_bazy``
+Tworzymy nową baze: 
+```mysql
+create database nazwa_bazy
+```
 
-Tworzymy nowego użytkownika, przypisując mu prawa do utworzonej bazy: `GRANT ALL PRIVILEGES ON nazwa_bazy.* TO 'uzytkownik'@'localhost' IDENTIFIED BY 'haslo';`
+Tworzymy nowego użytkownika, przypisując mu prawa do utworzonej bazy: 
+```mysql
+GRANT ALL PRIVILEGES ON nazwa_bazy.* TO 'uzytkownik'@'localhost' IDENTIFIED BY 'haslo';
+```
 
 Oczywiśćie nazwa_bazy, uzytkownik i haslo to wasz wybór. Polecam używać taką samą nazwe do bazy, co użytkownik, do zarządzania nią.
 
@@ -87,8 +93,6 @@ By uruchomić baze wpisujemy komende:
 By uruchomić serwer wpisujemy komende:
 
 `php -S localhost:80 -t \sciezka\do\mojej\strony\web` gdzie `\sciezka\do\mojej\strony`, to pełna ścieżka do folderu z waszą aplikacja.
-
-
 
 # Wersja dla pingwinków
 
