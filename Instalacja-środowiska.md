@@ -19,13 +19,31 @@ Wraz z mariaDB zainstalował nam się klient z GUI HeidiSQL, którego możemy u�
 
 # Wersja dla pingwinków
 
-Zależnie jakiej dystrybucji używacie, większość sprowadzać się będzie do wpisania komendy:
+Wpierw musimy dodać repozytorium z najnowszym php (o ile go jeszcze nie mamy).
 
-```sudo apt update && sudo apt install php7.2 mariadb-server```
+Prosta komenda: 
 
-lub
+(debian [Jessie\Stretch]): 
+```
+sudo apt install apt-transport-https lsb-release ca-certificates
+sudo wget -O /etc/apt/trusted.gpg.d/php.gpg https://packages.sury.org/php/apt.gpg
+echo "deb https://packages.sury.org/php/ $(lsb_release -sc) main" | sudo tee /etc/apt/sources.list.d/php.list
+sudo apt update
+```
 
-```sudo apt update && sudo apt install php7.1 mariadb-server```, jeżeli jeszcze nie ma dostępnej paczki php7.2 w repozytorium.
+(Ubuntu 14.04, 16.04, 17.04, & 17.10 i pochodne aka mint)
+```
+sudo add-apt-repository ppa:ondrej/php
+sudo apt update
+```
+
+I pozostaje instalacja:
+
+``sudo apt install php7.2-cli``
+
+# Configuracja
+
+@todo
 
 # Uruchomienie
 
