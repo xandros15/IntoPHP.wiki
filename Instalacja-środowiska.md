@@ -52,3 +52,8 @@ Wchodzimy w terminal jako administrator. Wpisujemy komende:
 `php -S localhost:80 -t \sciezka\do\mojej\strony\web` gdzie `\sciezka\do\mojej\strony`, to pełna ścieżka do folderu z waszą aplikacja.
 
 W przypadku linuxa, rozpoczynamy komende `sudo php -S...`
+
+
+## Żródła
+[https://www.phpdevs.pl/wstep-do-php/6-instalacja-php](https://www.phpdevs.pl/wstep-do-php/6-instalacja-php)
+[https://www.colinodell.com/blog/201711/installing-php-72](https://www.colinodell.com/blog/201711/installing-php-72)
