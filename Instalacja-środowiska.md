@@ -11,7 +11,7 @@
 
 Instalujemy VC zgodny z architekturą naszego procesora.
 
-Wypakowujemy np. do `C:\php`.
+Wypakowujemy do `C:\php`.
 
 Pobieramy i instalujemy [mariaDB](https://mariadb.org/download/).
 
