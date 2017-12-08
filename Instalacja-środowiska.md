@@ -122,9 +122,49 @@ I pozostaje instalacja:
 
 ## Konfiguracja
 
-@todo
+### php
+
+By mieć dostęp do funkcji z takich bibliotek jak gd, bz2, mbstring musimy doinstalować osobno paczki rozszerzeń. Robimy to za pomocą komendy:
+
+``sudo apt install php7.2-nazwa_biblioteki`` 
+
+Część bibliotek oczywiście jest już zainstalowana. Z tych bardziej popularniejszych brakować może:
+
+* bz2 [archiwa bz2]
+* curl [połączenia http z zewnętrznym serwerem]
+* gd2 [operacje na obrazkach]
+* intl [formatowanie danych na te zgodne z lokalizacją]
+* mbstring [operacje na stringach]
+
+### mysql
+
+Jak stworzyć baze i użytkownika do jej zarządzania:
+
+W konsoli wpisujemy: ``sudo mysql -uroot``.
+
+Jeśli dostaniemy błąd typu:  `Can't connect to MySQL server on 'localhost'` w konsoli, jako administrator, wpisujemy `sudo service mysql start`.
+
+Tworzymy nową baze: 
+```mysql
+create database nazwa_bazy
+```
+
+Tworzymy nowego użytkownika, przypisując mu prawa do utworzonej bazy: 
+```mysql
+GRANT ALL PRIVILEGES ON nazwa_bazy.* TO 'uzytkownik'@'localhost' IDENTIFIED BY 'haslo';
+```
+
+Oczywiście nazwa_bazy, uzytkownik i haslo to wasz wybór. Polecam używać taką samą nazwe do bazy, co użytkownik, do zarządzania nią.
 
 ## Uruchomienie
+
+### baza
+
+Wpisujemy następującą komende w terminalu:
+
+`sudo service mysql start`.
+
+### serwer
 
 Wpisujemy następującą komende w terminalu:
 
