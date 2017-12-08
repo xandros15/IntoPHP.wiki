@@ -2,7 +2,7 @@
 
 [https://www.phpdevs.pl/wstep-do-php/6-instalacja-php](https://www.phpdevs.pl/wstep-do-php/6-instalacja-php)
 
-# Wesja dla okienek
+# Wersja dla okienek
 
 ## Instalacja
 
@@ -132,3 +132,4 @@ Serwer, który odpalamy z lini poleceń, jest serwerem deweloperskim. Od takie p
 
 ## Żródła
 [https://www.colinodell.com/blog/201711/installing-php-72](https://www.colinodell.com/blog/201711/installing-php-72)
+[https://www.a2hosting.com/kb/developer-corner/mysql/managing-mysql-databases-and-users-from-the-command-line](https://www.a2hosting.com/kb/developer-corner/mysql/managing-mysql-databases-and-users-from-the-command-line)
