@@ -63,13 +63,13 @@ Te bardziej używane:
 
 ### mysql
 
-Jak stworzyć baze i użytkownika do jej zarządzania:
+Jak stworzyć bazę i użytkownika do jej zarządzania:
 
 W konsoli wpisujemy: ``mysql -uroot -p`` po czym wpisujemy hasło, które podaliśmy podczas instalacji.
 
 Jeśli dostaniemy błąd typu:  `Can't connect to MySQL server on 'localhost'` w konsoli, jako administrator, wpisujemy `net start mysql`.
 
-Tworzymy nową baze: 
+Tworzymy nową bazę: 
 ```mysql
 create database nazwa_bazy
 ```
@@ -79,20 +79,24 @@ Tworzymy nowego użytkownika, przypisując mu prawa do utworzonej bazy:
 GRANT ALL PRIVILEGES ON nazwa_bazy.* TO 'uzytkownik'@'localhost' IDENTIFIED BY 'haslo';
 ```
 
-Oczywiście nazwa_bazy, uzytkownik i haslo to wasz wybór. Polecam używać taką samą nazwe do bazy, co użytkownik, do zarządzania nią.
+Oczywiście nazwa_bazy, uzytkownik i haslo to wasz wybór. Dla ułatwienia można tak samo nazwać bazę i użytkownika.
 
 
 ## Uruchomienie
 
 Wchodzimy w terminal jako administrator.
 
-By uruchomić baze wpisujemy komende:
+By uruchomić bazę wpisujemy komendę:
 
 `net start mysql` lub  `mysqld`
 
-By uruchomić serwer wpisujemy komende:
+By uruchomić serwer wpisujemy komendę:
 
 `php -S localhost:80 -t \sciezka\do\mojej\strony\web` gdzie `\sciezka\do\mojej\strony`, to pełna ścieżka do folderu z waszą aplikacja.
+
+Mała konkluzja:
+
+Serwer, który odpalamy z lini poleceń, jest serwerem deweloperskim. Ot, takie proste narzędzie do testów.
 
 # Wersja dla pingwinków
 
@@ -138,13 +142,13 @@ Część bibliotek oczywiście jest już zainstalowana. Z tych bardziej popularn
 
 ### mysql
 
-Jak stworzyć baze i użytkownika do jej zarządzania:
+Jak stworzyć bazę i użytkownika do jej zarządzania:
 
 W konsoli wpisujemy: ``sudo mysql -uroot``.
 
 Jeśli dostaniemy błąd typu:  `Can't connect to MySQL server on 'localhost'` w konsoli, jako administrator, wpisujemy `sudo service mysql start`.
 
-Tworzymy nową baze: 
+Tworzymy nową bazę: 
 ```mysql
 create database nazwa_bazy
 ```
@@ -154,25 +158,25 @@ Tworzymy nowego użytkownika, przypisując mu prawa do utworzonej bazy:
 GRANT ALL PRIVILEGES ON nazwa_bazy.* TO 'uzytkownik'@'localhost' IDENTIFIED BY 'haslo';
 ```
 
-Oczywiście nazwa_bazy, uzytkownik i haslo to wasz wybór. Polecam używać taką samą nazwe do bazy, co użytkownik, do zarządzania nią.
+Oczywiście nazwa_bazy, uzytkownik i haslo to wasz wybór. Dla ułatwienia można tak samo nazwać bazę i użytkownika.
 
 ## Uruchomienie
 
 ### baza
 
-Wpisujemy następującą komende w terminalu:
+Wpisujemy następującą komendę w terminalu:
 
 `sudo service mysql start`.
 
 ### serwer
 
-Wpisujemy następującą komende w terminalu:
+Wpisujemy następującą komendę w terminalu:
 
 `sudo php -S localhost:80 -t \sciezka\do\mojej\strony\web` gdzie `\sciezka\do\mojej\strony`, to pełna ścieżka do folderu z waszą aplikacja.
 
 Mała konkluzja:
 
-Serwer, który odpalamy z lini poleceń, jest serwerem deweloperskim. Od takie proste narzędzie do testów.
+Serwer, który odpalamy z lini poleceń, jest serwerem deweloperskim. Ot, takie proste narzędzie do testów.
 
 ## Żródła
 [https://www.colinodell.com/blog/201711/installing-php-72](https://www.colinodell.com/blog/201711/installing-php-72)
