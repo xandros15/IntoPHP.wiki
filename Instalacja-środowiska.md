@@ -79,7 +79,7 @@ Tworzymy nowego użytkownika, przypisując mu prawa do utworzonej bazy:
 GRANT ALL PRIVILEGES ON nazwa_bazy.* TO 'uzytkownik'@'localhost' IDENTIFIED BY 'haslo';
 ```
 
-Oczywiśćie nazwa_bazy, uzytkownik i haslo to wasz wybór. Polecam używać taką samą nazwe do bazy, co użytkownik, do zarządzania nią.
+Oczywiście nazwa_bazy, uzytkownik i haslo to wasz wybór. Polecam używać taką samą nazwe do bazy, co użytkownik, do zarządzania nią.
 
 
 ## Uruchomienie
