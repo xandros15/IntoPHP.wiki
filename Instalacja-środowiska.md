@@ -180,4 +180,5 @@ Serwer, który odpalamy z lini poleceń, jest serwerem deweloperskim. Ot, takie 
 
 ## Żródła
 [https://www.colinodell.com/blog/201711/installing-php-72](https://www.colinodell.com/blog/201711/installing-php-72)
+
 [https://www.a2hosting.com/kb/developer-corner/mysql/managing-mysql-databases-and-users-from-the-command-line](https://www.a2hosting.com/kb/developer-corner/mysql/managing-mysql-databases-and-users-from-the-command-line)
