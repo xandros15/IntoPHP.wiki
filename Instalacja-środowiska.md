@@ -1,6 +1,4 @@
-# Wersja by awaluk
-
-[https://www.phpdevs.pl/wstep-do-php/6-instalacja-php](https://www.phpdevs.pl/wstep-do-php/6-instalacja-php)
+Dla chętnych wersja awaluka:  [https://www.phpdevs.pl/wstep-do-php/6-instalacja-php](https://www.phpdevs.pl/wstep-do-php/6-instalacja-php)
 
 # Wersja dla okienek
 
