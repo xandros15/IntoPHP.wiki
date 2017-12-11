@@ -1,6 +1,6 @@
 ## Kurs
 
-1. [Instalacja środowiska](https://github.com/xandros15/IntoPHP/wiki/Do-biegu-gotowi...)
+1. [Do biegu gotowi...](https://github.com/xandros15/IntoPHP/wiki/Do-biegu-gotowi...)
 
 
 ## Dodatkowe Pomoce
