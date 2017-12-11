@@ -14,7 +14,7 @@ tldr:
 
 chcę zobaczyć coś nowego:
 * atom/phpstorm
-* PHP 7.1 (którą znajdziecie na [php.net](http://windows.php.net/download#php-7.2) lub w linuksowym repozytorium)
+* PHP 7.1/7.2 (którą znajdziecie na [php.net](http://windows.php.net/download#php-7.2) lub w linuksowym repozytorium)
 * server mysql (polecam [mariaDB](https://mariadb.org/))
 * client mysql (Jakikolwiek. Może być ten instalowany wraz z serwerem, lub [phpmyadmin](https://www.phpmyadmin.net/downloads/))
 
