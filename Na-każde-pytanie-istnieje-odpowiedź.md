@@ -127,7 +127,6 @@ Content-type: text/html;charset=UTF-8
 Wysłane zostało zapytanie: GET 
 Na adres: /pokacycki?foo=bar
 Wartość zmiennej w uri "foo" jest równa: bar
-8xcKSUFi
 ```
 
 Z ciekawości rzućmy sobie takim skryptem:
