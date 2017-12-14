@@ -1,6 +1,6 @@
 Aby zacząć pracę, potrzebujemy stworzyć parę narzedzi. Przed tym należy wyjaśnić, jak działa przeplyw danych oczami programisty PHP.
 
-Kamil97, chce wejść na strone https://forum.pasja-informatyki.pl/programowanie/php-symfony-zend
+Kamil, chce wejść na strone https://forum.pasja-informatyki.pl/programowanie/php-symfony-zend
 
 W tym celu wpisuje w pasku przeglądarki adres, lub klika w odnośnik.
 
