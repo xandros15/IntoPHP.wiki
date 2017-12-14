@@ -88,11 +88,11 @@ Content-Type: text/html; charset=utf-8
 
 HTML jest interpretowany przez przeglądarke i wyświetla się strona.
 
-**Uwaga**: dodałem pewien rodzaj uproszczenia, gdyż na tym poziomie, nie musicie wiedzieć, jak działają sockety.
+**Uwaga**: dodałem pewien rodzaj uproszczenia, gdyż na tym poziomie, pewne rzeczy są zbędne (np. sockety).
 
 Dobra, to jak to wygląda po stronie serwera:
 
-Serwer nginx/apache/php/httpd/IIS/etc wysyła to wszystko do interpretera PHP.
+Serwer ``nginx/apache/php/httpd/IIS/etc`` wysyła to wszystko do interpretera PHP.
 
 PHP parsuje dane i dodaje do zmiennych globalnych `$_SERVER/$_GET/$_POST/$_FILES/$_REQUEST/$_COOKIE`
 
