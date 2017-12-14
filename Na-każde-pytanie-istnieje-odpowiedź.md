@@ -1,10 +1,10 @@
-Aby zaczac prace potrzebujemy stworzyc pare narzedzi, ale przed tym musimy wyjaśnić, jak działa przeplyw danych oczami programisty PHP.
+Aby zacząć pracę, potrzebujemy stworzyć parę narzedzi. Przed tym należy wyjaśnić, jak działa przeplyw danych oczami programisty PHP.
 
-Kamil97, chce **zobaczyć** strone z ostatnimi wpisami o kategori php.
+Kamil97, chce wejść na strone https://forum.pasja-informatyki.pl/programowanie/php-symfony-zend
 
-W tym celu wpisuje w adress przeglądarki https://forum.pasja-informatyki.pl/programowanie/php-symfony-zend.
+W tym celu wpisuje w pasku przeglądarki adres, lub klika w odnośnik.
 
-Przeglądarka **odpowiada** na **zapytanie** całą stroną internetową w postaci html.
+Przeglądarka **odpowiada** na **zapytanie** całą stroną internetową w postaci HTML.
 
 Podejżyjmy trochę głębiej, jak to się wykonuje:
 
@@ -86,7 +86,7 @@ Content-Type: text/html; charset=utf-8
 <TUTAJ JAKIS KOD HTML>
 ```
 
-Html jest interpretowany przez przeglądarke i wyświetla się strona.
+HTML jest interpretowany przez przeglądarke i wyświetla się strona.
 
 **Uwaga**: dodałem pewien rodzaj uproszczenia, gdyż na tym poziomie, nie musicie wiedzieć, jak działają sockety.
 
