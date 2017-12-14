@@ -6,7 +6,7 @@ W tym celu wpisuje w pasku przeglądarki adres, lub klika w odnośnik.
 
 Przeglądarka **odpowiada** na **zapytanie** całą stroną internetową w postaci HTML.
 
-Podejżyjmy trochę głębiej, jak to się wykonuje:
+Co tak naprawdę dzieje się pod całą warstwą:
 
 Nasza przeglądarka łączy się z serwerem po adresie ip na odpowiednim porcie, następnie wysyła mu następujące **zapytanie**:
 ```
