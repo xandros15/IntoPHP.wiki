@@ -6,7 +6,7 @@ W tym celu wpisuje w pasku przeglądarki adres, lub klika w odnośnik.
 
 Przeglądarka **odpowiada** na **zapytanie** całą stroną internetową w postaci HTML.
 
-###Co tak naprawdę dzieje się pod całą warstwą:###
+### Co tak naprawdę dzieje się pod całą warstwą:
 
 Nasza przeglądarka łączy się z serwerem po adresie ip na odpowiednim porcie, następnie wysyła mu następujące **zapytanie**:
 ```
@@ -146,6 +146,7 @@ Dzięki temu możemy swobodnie zinterpretować **zapytanie** i stworzyć na jego
 * zalogować użytkownika.
 * wyświetlić ostatnie posty.
 
+### Let's do this
 
 Przeparsujmy zapytanie i wyślijmy odpowiedz. Do tego celu stworzymy przykładowe funkcje, 
 
