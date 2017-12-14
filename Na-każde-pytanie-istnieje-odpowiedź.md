@@ -262,7 +262,7 @@ function response(string $body, int $code = 200, array $headers = [])
  * @param int $code
  * @param array $headers
  */
-function redirect(string $location, $code = 302, array $headers = [])
+function redirect(string $location, int $code = 302, array $headers = [])
 {
     $headers = array_merge($headers, ['Location' => $location]);
     response('', $code, $headers);
